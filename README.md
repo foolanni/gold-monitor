@@ -1,15 +1,15 @@
-# 金价监控桌面插件
+# 贵金属实时监控
 
-一个轻量级的实时国际金价监控桌面小插件，支持 Windows 和 macOS。
+一个轻量级的贵金属实时价格监控桌面应用，支持 Windows 和 macOS。
 
 ## 功能特点
 
-- 实时显示黄金、白银、铂金价格
-- 24小时涨跌幅显示
-- 迷你走势图
-- 窗口置顶功能
-- 自动刷新（每60秒）
-- 深色主题界面
+- 实时监控黄金、白银、铂金国际价格
+- 24小时涨跌幅实时显示
+- 迷你走势图直观展示价格趋势
+- 窗口置顶功能，随时掌握行情
+- 自动刷新（每60秒更新数据）
+- 深色主题界面，护眼舒适
 
 ## 技术栈
 
@@ -45,12 +45,12 @@ npm run tauri build
 ```
 
 构建产物：
-- Windows: `src-tauri/target/release/bundle/msi/金价监控_0.1.0_x64.msi`
-- macOS: `src-tauri/target/release/bundle/dmg/金价监控_0.1.0_aarch64.dmg`
+- Windows: `src-tauri/target/release/bundle/msi/贵金属监控_0.1.0_x64.msi`
+- macOS: `src-tauri/target/release/bundle/dmg/贵金属监控_0.1.0_aarch64.dmg`
 
-## 配置真实金价 API
+## 配置真实价格 API
 
-默认使用模拟数据。要获取真实金价，请：
+默认使用模拟数据。要获取真实贵金属价格，请：
 
 1. 注册 [GoldAPI.io](https://www.goldapi.io/) 获取免费 API Key（每月100次请求）
 
@@ -74,7 +74,7 @@ const API_CONFIG = {
 ## 项目结构
 
 ```
-plugin-glod/
+gold-monitor/
 ├── src/                    # React 前端
 │   ├── components/         # UI 组件
 │   │   ├── TitleBar.tsx   # 自定义标题栏
